@@ -1,5 +1,5 @@
 import React from 'react';
-import './SearchBar.css'; // styling file
+import './Searchbar.css'; // styling file
 
 const SearchBar = () => {
   return (
